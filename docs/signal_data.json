@@ -1,34 +1,34 @@
 {
   "current": {
-    "date": "2026-12-04",
-    "close": 1526.32,
-    "dif": 4.4533,
-    "dea": -14.4256,
-    "macd_bar": 37.7579,
+    "date": "2026-12-07",
+    "close": 1487.6,
+    "dif": 3.5189,
+    "dea": -11.8621,
+    "macd_bar": 30.762,
     "position": "long",
     "position_cn": "持仓中"
   },
   "approaching": {
-    "distance": 18.88,
-    "distance_pct": 130.87,
+    "distance": 15.38,
+    "distance_pct": 129.66,
     "direction": "DIF在DEA上方",
     "approaching_dead": false,
     "approaching_gold": false,
-    "alert": "DIF 在 DEA 上方 130.9%，距离较远"
+    "alert": "DIF 在 DEA 上方 129.7%，距离较远"
   },
   "performance": {
-    "total_return": 269.82,
-    "annual_return": 21.7,
-    "max_drawdown": -27.25,
-    "sharpe": 0.9,
-    "calmar": 0.8,
+    "total_return": 260.45,
+    "annual_return": 21.22,
+    "max_drawdown": -27.35,
+    "sharpe": 0.88,
+    "calmar": 0.78,
     "total_trades": 47,
     "win_rate": 46.8,
     "profit_factor": 3.07
   },
   "benchmark": {
-    "total_return": 47.21,
-    "annual_return": 5.98,
+    "total_return": 43.47,
+    "annual_return": 5.57,
     "max_drawdown": -57.93
   },
   "all_signals": [
@@ -1682,9 +1682,9 @@
       "benchmark": 1.534
     },
     {
-      "date": "2026-12-04",
-      "strategy": 3.6982,
-      "benchmark": 1.4721
+      "date": "2026-12-07",
+      "strategy": 3.6045,
+      "benchmark": 1.4347
     }
   ],
   "yearly": [
@@ -1726,15 +1726,15 @@
     },
     {
       "year": 2026,
-      "strategy": 13.9,
-      "benchmark": -10.0,
-      "excess": 23.9
+      "strategy": 11.0,
+      "benchmark": -12.3,
+      "excess": 23.3
     }
   ],
-  "update_time": "2026-12-07 19:12:45",
+  "update_time": "2026-12-08 00:43:04",
   "intraday": {
     "market_time": "2026-12-07 15:35:39",
-    "generated_time": "2026-12-07 19:12:45",
+    "generated_time": "2026-12-08 00:43:04",
     "price": 1487.5958,
     "dif": 3.5189,
     "dea": -11.8621,
@@ -1753,5 +1753,5 @@
   },
   "data_source": "sina_realtime",
   "market_time": "2026-12-07 15:35:39",
-  "generated_time": "2026-12-07 19:12:45"
+  "generated_time": "2026-12-08 00:43:04"
 }
