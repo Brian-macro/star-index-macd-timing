@@ -1731,13 +1731,27 @@
       "excess": 23.3
     }
   ],
-  "update_time": "2026-12-08 04:55:49",
+  "update_time": "2026-12-08 19:58:53",
+  "intraday": {
+    "market_time": "2026-12-08 15:30:36",
+    "generated_time": "2026-12-08 19:58:53",
+    "price": 1542.6518,
+    "dif": 5.4292,
+    "dea": -9.3919,
+    "macd_bar": 29.6423,
+    "position": "long",
+    "signal_type": "none",
+    "signal_label": "暂无预估穿越信号",
+    "is_estimated": true,
+    "strategy_nav": 3.7378,
+    "benchmark_nav": 1.4878
+  },
   "signal_status": {
-    "phase": "close",
-    "is_estimated": false,
-    "label": "收盘确认"
+    "phase": "intraday",
+    "is_estimated": true,
+    "label": "暂无预估穿越信号"
   },
   "data_source": "sina_realtime",
-  "market_time": "2026-12-07 15:35:39",
-  "generated_time": "2026-12-08 04:55:49"
+  "market_time": "2026-12-08 15:30:36",
+  "generated_time": "2026-12-08 19:58:53"
 }
