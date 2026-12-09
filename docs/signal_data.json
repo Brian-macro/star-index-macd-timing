@@ -27,7 +27,7 @@
     "profit_factor": 3.07
   },
   "benchmark": {
-    "total_return": 48.78,
+    "total_return": 48.79,
     "annual_return": 6.14,
     "max_drawdown": -57.93
   },
@@ -1684,7 +1684,7 @@
     {
       "date": "2026-12-08",
       "strategy": 3.7378,
-      "benchmark": 1.4878
+      "benchmark": 1.4879
     }
   ],
   "yearly": [
@@ -1731,13 +1731,27 @@
       "excess": 24.1
     }
   ],
-  "update_time": "2026-12-09 03:39:40",
+  "update_time": "2026-12-09 21:02:28",
+  "intraday": {
+    "market_time": "2026-12-09 15:35:39",
+    "generated_time": "2026-12-09 21:02:28",
+    "price": 1552.3688,
+    "dif": 7.2596,
+    "dea": -7.0131,
+    "macd_bar": 28.5456,
+    "position": "long",
+    "signal_type": "none",
+    "signal_label": "暂无预估穿越信号",
+    "is_estimated": true,
+    "strategy_nav": 3.7614,
+    "benchmark_nav": 1.4972
+  },
   "signal_status": {
-    "phase": "close",
-    "is_estimated": false,
-    "label": "收盘确认"
+    "phase": "intraday",
+    "is_estimated": true,
+    "label": "暂无预估穿越信号"
   },
   "data_source": "sina_realtime",
-  "market_time": "2026-12-08 15:30:36",
-  "generated_time": "2026-12-09 03:39:40"
+  "market_time": "2026-12-09 15:35:39",
+  "generated_time": "2026-12-09 21:02:28"
 }
