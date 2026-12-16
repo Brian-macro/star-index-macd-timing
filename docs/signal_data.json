@@ -1731,10 +1731,10 @@
       "excess": 24.0
     }
   ],
-  "update_time": "2026-12-16 05:24:12",
+  "update_time": "2026-12-16 08:56:44",
   "intraday": {
     "market_time": "2026-12-15 15:43:39",
-    "generated_time": "2026-12-16 05:24:12",
+    "generated_time": "2026-12-16 08:56:44",
     "price": 1534.6602,
     "dif": 7.9638,
     "dea": 0.157,
@@ -1753,5 +1753,5 @@
   },
   "data_source": "sina_realtime",
   "market_time": "2026-12-15 15:43:39",
-  "generated_time": "2026-12-16 05:24:12"
+  "generated_time": "2026-12-16 08:56:44"
 }
