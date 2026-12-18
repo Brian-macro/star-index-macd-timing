@@ -1,24 +1,24 @@
 {
   "current": {
-    "date": "2026-12-17",
-    "close": 1536.58,
-    "dif": 7.4207,
-    "dea": 2.1204,
-    "macd_bar": 10.6006,
+    "date": "2026-12-18",
+    "close": 1531.37,
+    "dif": 6.8229,
+    "dea": 2.7922,
+    "macd_bar": 8.0614,
     "position": "long",
     "position_cn": "持仓中"
   },
   "approaching": {
-    "distance": 5.3,
-    "distance_pct": 249.97,
+    "distance": 4.03,
+    "distance_pct": 144.36,
     "direction": "DIF在DEA上方",
     "approaching_dead": false,
     "approaching_gold": false,
-    "alert": "DIF 在 DEA 上方 250.0%，距离较远"
+    "alert": "DIF 在 DEA 上方 144.4%，距离较远"
   },
   "performance": {
-    "total_return": 272.31,
-    "annual_return": 21.7,
+    "total_return": 271.05,
+    "annual_return": 21.62,
     "max_drawdown": -27.35,
     "sharpe": 0.9,
     "calmar": 0.79,
@@ -27,8 +27,8 @@
     "profit_factor": 3.07
   },
   "benchmark": {
-    "total_return": 48.2,
-    "annual_return": 6.05,
+    "total_return": 47.7,
+    "annual_return": 5.99,
     "max_drawdown": -57.93
   },
   "all_signals": [
@@ -1682,9 +1682,9 @@
       "benchmark": 1.534
     },
     {
-      "date": "2026-12-17",
-      "strategy": 3.7231,
-      "benchmark": 1.482
+      "date": "2026-12-18",
+      "strategy": 3.7105,
+      "benchmark": 1.477
     }
   ],
   "yearly": [
@@ -1726,32 +1726,18 @@
     },
     {
       "year": 2026,
-      "strategy": 14.6,
-      "benchmark": -9.4,
-      "excess": 24.0
+      "strategy": 14.2,
+      "benchmark": -9.7,
+      "excess": 23.9
     }
   ],
-  "update_time": "2026-12-18 21:38:46",
-  "intraday": {
-    "market_time": "2026-12-18 15:35:39",
-    "generated_time": "2026-12-18 21:38:46",
-    "price": 1531.3653,
-    "dif": 6.8229,
-    "dea": 2.7922,
-    "macd_bar": 8.0614,
-    "position": "long",
-    "signal_type": "none",
-    "signal_label": "暂无预估穿越信号",
-    "is_estimated": true,
-    "strategy_nav": 3.7105,
-    "benchmark_nav": 1.477
-  },
+  "update_time": "2026-12-18 22:12:23",
   "signal_status": {
-    "phase": "intraday",
-    "is_estimated": true,
-    "label": "暂无预估穿越信号"
+    "phase": "close",
+    "is_estimated": false,
+    "label": "收盘确认"
   },
   "data_source": "sina_realtime",
   "market_time": "2026-12-18 15:35:39",
-  "generated_time": "2026-12-18 21:38:46"
+  "generated_time": "2026-12-18 22:12:23"
 }
