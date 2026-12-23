@@ -1,34 +1,34 @@
 {
   "current": {
-    "date": "2026-12-22",
-    "close": 1477.87,
-    "dif": 3.3064,
-    "dea": 3.3189,
-    "macd_bar": -0.0249,
+    "date": "2026-12-23",
+    "close": 1436.35,
+    "dif": -1.1773,
+    "dea": 2.6766,
+    "macd_bar": -7.7077,
     "position": "cash",
     "position_cn": "空仓中"
   },
   "approaching": {
-    "distance": -0.01,
-    "distance_pct": 0.37,
+    "distance": -3.85,
+    "distance_pct": 143.99,
     "direction": "DIF在DEA下方",
     "approaching_dead": false,
-    "approaching_gold": true,
-    "alert": "🔔 DIF 逼近 DEA，仅差 0.4%，即将金叉！准备买入"
+    "approaching_gold": false,
+    "alert": "DIF 在 DEA 下方 144.0%，距离较远"
   },
   "performance": {
-    "total_return": 258.09,
-    "annual_return": 20.95,
-    "max_drawdown": -27.83,
+    "total_return": 256.35,
+    "annual_return": 20.85,
+    "max_drawdown": -28.18,
     "sharpe": 0.87,
-    "calmar": 0.75,
-    "total_trades": 47,
-    "win_rate": 46.8,
-    "profit_factor": 3.07
+    "calmar": 0.74,
+    "total_trades": 48,
+    "win_rate": 45.8,
+    "profit_factor": 3.13
   },
   "benchmark": {
-    "total_return": 42.54,
-    "annual_return": 5.43,
+    "total_return": 38.53,
+    "annual_return": 4.98,
     "max_drawdown": -57.93
   },
   "all_signals": [
@@ -1271,6 +1271,16 @@
       "bh_return": -7.47,
       "excess": -2.19,
       "holding_days": 17
+    },
+    {
+      "entry_date": "2026-11-30",
+      "exit_date": "2026-12-23",
+      "entry_price": 1498.59,
+      "exit_price": 1470.68,
+      "return": -1.86,
+      "bh_return": -9.69,
+      "excess": 7.83,
+      "holding_days": 23
     }
   ],
   "nav_monthly": [
@@ -1690,9 +1700,9 @@
       "benchmark": 1.534
     },
     {
-      "date": "2026-12-22",
-      "strategy": 3.5809,
-      "benchmark": 1.4254
+      "date": "2026-12-23",
+      "strategy": 3.5635,
+      "benchmark": 1.3853
     }
   ],
   "yearly": [
@@ -1734,32 +1744,18 @@
     },
     {
       "year": 2026,
-      "strategy": 10.2,
-      "benchmark": -12.9,
-      "excess": 23.1
+      "strategy": 9.7,
+      "benchmark": -15.3,
+      "excess": 25.0
     }
   ],
-  "update_time": "2026-12-23 22:38:53",
-  "intraday": {
-    "market_time": "2026-12-23 15:35:39",
-    "generated_time": "2026-12-23 22:38:53",
-    "price": 1436.3503,
-    "dif": -1.1773,
-    "dea": 2.6766,
-    "macd_bar": -7.7077,
-    "position": "long",
-    "signal_type": "none",
-    "signal_label": "暂无预估穿越信号",
-    "is_estimated": true,
-    "strategy_nav": 3.4804,
-    "benchmark_nav": 1.3853
-  },
+  "update_time": "2026-12-23 23:01:21",
   "signal_status": {
-    "phase": "intraday",
-    "is_estimated": true,
-    "label": "暂无预估穿越信号"
+    "phase": "close",
+    "is_estimated": false,
+    "label": "收盘确认"
   },
   "data_source": "sina_realtime",
   "market_time": "2026-12-23 15:35:39",
-  "generated_time": "2026-12-23 22:38:53"
+  "generated_time": "2026-12-23 23:01:21"
 }
