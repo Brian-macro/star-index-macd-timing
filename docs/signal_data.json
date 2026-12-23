@@ -1739,10 +1739,10 @@
       "excess": 23.1
     }
   ],
-  "update_time": "2026-12-23 15:29:22",
+  "update_time": "2026-12-23 16:32:11",
   "intraday": {
-    "market_time": "2026-12-23 15:29:18",
-    "generated_time": "2026-12-23 15:29:22",
+    "market_time": "2026-12-23 15:35:39",
+    "generated_time": "2026-12-23 16:32:11",
     "price": 1436.3503,
     "dif": -1.1773,
     "dea": 2.6766,
@@ -1760,6 +1760,6 @@
     "label": "暂无预估穿越信号"
   },
   "data_source": "sina_realtime",
-  "market_time": "2026-12-23 15:29:18",
-  "generated_time": "2026-12-23 15:29:22"
+  "market_time": "2026-12-23 15:35:39",
+  "generated_time": "2026-12-23 16:32:11"
 }
