@@ -1,24 +1,24 @@
 {
   "current": {
-    "date": "2026-12-25",
-    "close": 1418.59,
-    "dif": -7.0597,
-    "dea": 0.5389,
-    "macd_bar": -15.1971,
+    "date": "2026-12-28",
+    "close": 1402.01,
+    "dif": -10.5047,
+    "dea": -1.0388,
+    "macd_bar": -18.9318,
     "position": "cash",
     "position_cn": "空仓中"
   },
   "approaching": {
-    "distance": -7.6,
-    "distance_pct": 1410.09,
+    "distance": -9.47,
+    "distance_pct": 911.25,
     "direction": "DIF在DEA下方",
     "approaching_dead": false,
     "approaching_gold": false,
-    "alert": "DIF 在 DEA 下方 1410.1%，距离较远"
+    "alert": "DIF 在 DEA 下方 911.3%，距离较远"
   },
   "performance": {
     "total_return": 256.35,
-    "annual_return": 20.82,
+    "annual_return": 20.81,
     "max_drawdown": -28.18,
     "sharpe": 0.87,
     "calmar": 0.74,
@@ -27,8 +27,8 @@
     "profit_factor": 3.13
   },
   "benchmark": {
-    "total_return": 36.82,
-    "annual_return": 4.78,
+    "total_return": 35.22,
+    "annual_return": 4.59,
     "max_drawdown": -57.93
   },
   "all_signals": [
@@ -1700,9 +1700,9 @@
       "benchmark": 1.534
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "strategy": 3.5635,
-      "benchmark": 1.3682
+      "benchmark": 1.3522
     }
   ],
   "yearly": [
@@ -1745,14 +1745,14 @@
     {
       "year": 2026,
       "strategy": 9.7,
-      "benchmark": -16.3,
-      "excess": 26.1
+      "benchmark": -17.3,
+      "excess": 27.0
     }
   ],
-  "update_time": "2026-12-28 21:57:21",
+  "update_time": "2026-12-29 01:29:34",
   "intraday": {
     "market_time": "2026-12-28 15:35:38",
-    "generated_time": "2026-12-28 21:57:21",
+    "generated_time": "2026-12-29 01:29:34",
     "price": 1402.014,
     "dif": -10.5047,
     "dea": -1.0388,
@@ -1771,5 +1771,5 @@
   },
   "data_source": "sina_realtime",
   "market_time": "2026-12-28 15:35:38",
-  "generated_time": "2026-12-28 21:57:21"
+  "generated_time": "2026-12-29 01:29:34"
 }
