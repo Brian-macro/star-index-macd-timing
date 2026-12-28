@@ -10,7 +10,7 @@
   },
   "approaching": {
     "distance": -7.6,
-    "distance_pct": 1410.1,
+    "distance_pct": 1410.09,
     "direction": "DIF在DEA下方",
     "approaching_dead": false,
     "approaching_gold": false,
@@ -1749,13 +1749,27 @@
       "excess": 26.1
     }
   ],
-  "update_time": "2026-12-25 22:58:40",
+  "update_time": "2026-12-28 16:26:23",
+  "intraday": {
+    "market_time": "2026-12-28 15:35:38",
+    "generated_time": "2026-12-28 16:26:23",
+    "price": 1402.014,
+    "dif": -10.5047,
+    "dea": -1.0388,
+    "macd_bar": -18.9318,
+    "position": "cash",
+    "signal_type": "none",
+    "signal_label": "暂无预估穿越信号",
+    "is_estimated": true,
+    "strategy_nav": 3.5635,
+    "benchmark_nav": 1.3522
+  },
   "signal_status": {
-    "phase": "close",
-    "is_estimated": false,
-    "label": "收盘确认"
+    "phase": "intraday",
+    "is_estimated": true,
+    "label": "暂无预估穿越信号"
   },
   "data_source": "sina_realtime",
-  "market_time": "2026-12-25 15:35:39",
-  "generated_time": "2026-12-25 22:58:40"
+  "market_time": "2026-12-28 15:35:38",
+  "generated_time": "2026-12-28 16:26:23"
 }
